@@ -281,7 +281,7 @@ export function PosView({
             id="pos-client-select"
             value={selectedClientId}
             onChange={(e) => setSelectedClientId(e.target.value)}
-            className="flex-1 min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+            className="flex-1 min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
           >
             <option value="">Consumidor Final</option>
             {clients.map((client) => (
@@ -293,7 +293,7 @@ export function PosView({
           <button
             type="button"
             onClick={onQuickCreateClient}
-            className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-slate-300 bg-white text-slate-700 hover:border-orange-400 hover:text-orange-600 transition-colors"
+            className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-slate-300 bg-white text-slate-700 hover:border-blue-500 hover:text-blue-600 transition-colors"
             title="Nuevo cliente"
           >
             <UserPlus className="w-4 h-4" />
@@ -380,7 +380,7 @@ export function PosView({
               id="pos-payment"
               value={paymentMethod}
               onChange={(e) => setPaymentMethod(e.target.value as PaymentMethod)}
-              className="w-full min-h-[40px] px-2.5 py-1.5 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full min-h-[40px] px-2.5 py-1.5 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
             >
               {(Object.keys(PAYMENT_METHOD_LABELS) as PaymentMethod[]).map((method) => (
                 <option key={method} value={method}>
@@ -401,7 +401,7 @@ export function PosView({
               value={discountInput}
               onChange={(e) => setDiscountInput(e.target.value)}
               placeholder="0.00"
-              className="w-full min-h-[40px] px-2.5 py-1.5 rounded-xl border border-slate-300 bg-white text-xs font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full min-h-[40px] px-2.5 py-1.5 rounded-xl border border-slate-300 bg-white text-xs font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
         </div>
@@ -423,7 +423,7 @@ export function PosView({
                 className={`w-full min-h-[40px] px-2.5 py-1.5 rounded-xl border bg-white text-xs font-mono tabular-nums focus:outline-none focus:ring-2 ${
                   cashShort
                     ? 'border-red-400 focus:ring-red-500 text-red-700'
-                    : 'border-slate-300 focus:ring-orange-500 text-slate-900'
+                    : 'border-slate-300 focus:ring-blue-500 text-slate-900'
                 }`}
               />
             </div>
@@ -442,7 +442,7 @@ export function PosView({
           onChange={(e) => setInvoiceNotes(e.target.value)}
           placeholder="Nota opcional de factura..."
           maxLength={200}
-          className="w-full min-h-[38px] px-3 py-1.5 rounded-xl border border-slate-200 bg-white text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-orange-500"
+          className="w-full min-h-[38px] px-3 py-1.5 rounded-xl border border-slate-200 bg-white text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
 
         <div className="space-y-1 text-xs text-slate-600 pt-1">
@@ -462,7 +462,7 @@ export function PosView({
           </div>
           <div className="flex justify-between items-baseline text-base font-extrabold text-slate-900 pt-1.5 border-t border-slate-200">
             <span>Total a cobrar</span>
-            <span className="font-mono tabular-nums text-xl text-orange-600">
+            <span className="font-mono tabular-nums text-xl text-blue-600">
               {formatMoney(total, currency)}
             </span>
           </div>
@@ -472,7 +472,7 @@ export function PosView({
           type="button"
           disabled={cart.length === 0 || submitting || cashShort}
           onClick={() => void handleCheckout()}
-          className="w-full min-h-[48px] px-4 py-3 rounded-xl bg-orange-600 text-white text-sm font-bold hover:bg-orange-700 disabled:bg-slate-300 disabled:text-slate-500 transition-colors flex items-center justify-center gap-2 whitespace-nowrap"
+          className="w-full min-h-[48px] px-4 py-3 rounded-xl bg-blue-600 text-white text-sm font-bold hover:bg-blue-700 disabled:bg-slate-300 disabled:text-slate-500 transition-colors flex items-center justify-center gap-2 whitespace-nowrap"
         >
           <CreditCard className="w-4 h-4" />
           {submitting ? 'Procesando factura...' : 'Facturar y cobrar'}
@@ -489,26 +489,26 @@ export function PosView({
         <div className="bg-white border border-slate-200 rounded-2xl p-3.5 space-y-2.5">
           <form onSubmit={handleBarcodeFormSubmit} className="flex flex-wrap sm:flex-nowrap items-center gap-2">
             <div className="relative flex-1 min-w-[200px]">
-              <Barcode className="w-4 h-4 text-orange-600 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <Barcode className="w-4 h-4 text-blue-600 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
                 ref={barcodeRef}
                 type="text"
                 value={barcodeInput}
                 onChange={(e) => setBarcodeInput(e.target.value)}
                 placeholder="Escanea código de barras o escribe SKU (F2)..."
-                className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-300 text-sm font-mono text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
+                className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-300 text-sm font-mono text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
               />
             </div>
             <button
               type="submit"
-              className="min-h-[44px] px-4 py-2 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition-colors whitespace-nowrap shrink-0"
+              className="min-h-[44px] px-4 py-2 rounded-xl bg-sky-100 text-blue-900 border border-sky-200 text-sm font-semibold hover:bg-sky-200/80 transition-colors whitespace-nowrap shrink-0"
             >
               Agregar
             </button>
             <button
               type="button"
               onClick={() => setScannerOpen(true)}
-              className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors whitespace-nowrap shrink-0"
+              className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap shrink-0"
             >
               <Camera className="w-4 h-4" />
               <span>Cámara</span>
@@ -516,8 +516,8 @@ export function PosView({
           </form>
 
           {unmatchedBarcode && (
-            <div className="flex flex-wrap items-center justify-between gap-2 bg-amber-50 border border-amber-200 rounded-xl px-3.5 py-2.5 text-xs">
-              <span className="text-amber-900">
+            <div className="flex flex-wrap items-center justify-between gap-2 bg-sky-50 border border-sky-200 rounded-xl px-3.5 py-2.5 text-xs">
+              <span className="text-sky-950">
                 El código <strong className="font-mono">{unmatchedBarcode}</strong> no existe en tu inventario.
               </span>
               <div className="flex items-center gap-2">
@@ -528,14 +528,14 @@ export function PosView({
                     setUnmatchedBarcode(null);
                     onQuickCreateProductWithBarcode(code);
                   }}
-                  className="min-h-[34px] px-3 py-1.5 rounded-lg bg-orange-600 text-white font-semibold hover:bg-orange-700 transition-colors whitespace-nowrap"
+                  className="min-h-[34px] px-3 py-1.5 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap"
                 >
                   Registrar producto ahora
                 </button>
                 <button
                   type="button"
                   onClick={() => setUnmatchedBarcode(null)}
-                  className="text-amber-800 hover:text-amber-950 px-2 py-1"
+                  className="text-sky-800 hover:text-sky-950 px-2 py-1"
                 >
                   Descartar
                 </button>
@@ -553,7 +553,7 @@ export function PosView({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Buscar producto por nombre, código o categoría..."
-              className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
 
@@ -565,8 +565,8 @@ export function PosView({
                 onClick={() => setSelectedCategory(cat)}
                 className={`min-h-[38px] px-3 py-1.5 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap shrink-0 ${
                   selectedCategory === cat
-                    ? 'bg-slate-900 text-white'
-                    : 'bg-white border border-slate-200 text-slate-600 hover:text-slate-900 hover:border-slate-300'
+                    ? 'bg-blue-600 text-white'
+                    : 'bg-white border border-slate-200 text-slate-600 hover:text-blue-700 hover:border-sky-300'
                 }`}
               >
                 {cat}
@@ -578,7 +578,7 @@ export function PosView({
         {/* Product Grid or Clean Zero-Data Empty State */}
         {products.length === 0 ? (
           <div className="bg-white border border-slate-200 rounded-2xl p-8 sm:p-12 text-center space-y-4 my-auto">
-            <div className="w-12 h-12 rounded-2xl bg-orange-50 text-orange-600 flex items-center justify-center mx-auto">
+            <div className="w-12 h-12 rounded-2xl bg-sky-50 text-blue-600 flex items-center justify-center mx-auto">
               <PackagePlus className="w-6 h-6" />
             </div>
             <div className="space-y-1 max-w-md mx-auto">
@@ -592,7 +592,7 @@ export function PosView({
               <button
                 type="button"
                 onClick={() => onQuickCreateProductWithBarcode('')}
-                className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors"
+                className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors"
               >
                 <Plus className="w-4 h-4" />
                 Agregar primer producto
@@ -656,8 +656,8 @@ export function PosView({
                     outOfStock
                       ? 'border-slate-200 opacity-55 cursor-not-allowed'
                       : inCart
-                        ? 'border-orange-500 ring-1 ring-orange-500/30 hover:bg-orange-50/20'
-                        : 'border-slate-200 hover:border-orange-400 active:scale-[0.99]'
+                        ? 'border-blue-500 ring-1 ring-blue-500/30 hover:bg-sky-50/40'
+                        : 'border-slate-200 hover:border-blue-400 active:scale-[0.99]'
                   }`}
                 >
                   <div className="space-y-1 w-full">
@@ -666,7 +666,7 @@ export function PosView({
                         {product.name}
                       </h3>
                       {inCart && (
-                        <span className="font-mono tabular-nums text-xs font-bold text-orange-600 shrink-0">
+                        <span className="font-mono tabular-nums text-xs font-bold text-blue-600 shrink-0">
                           ×{formatNumber(inCart.quantity)}
                         </span>
                       )}
@@ -712,15 +712,15 @@ export function PosView({
           <button
             type="button"
             onClick={() => setMobileCartOpen(true)}
-            className="pointer-events-auto w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-slate-900 text-white shadow-lg flex items-center justify-between gap-3 active:scale-[0.99] transition-transform"
+            className="pointer-events-auto w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-blue-600 text-white shadow-lg flex items-center justify-between gap-3 active:scale-[0.99] transition-transform"
           >
             <div className="flex items-center gap-2.5 min-w-0">
-              <CheckCircle2 className="w-5 h-5 text-orange-400 shrink-0" />
+              <CheckCircle2 className="w-5 h-5 text-sky-200 shrink-0" />
               <span className="text-sm font-semibold truncate">
                 Ver ticket ({formatNumber(totalUnitsInCart)} unid.)
               </span>
             </div>
-            <span className="font-mono tabular-nums text-base font-extrabold text-orange-400 shrink-0">
+            <span className="font-mono tabular-nums text-base font-extrabold text-white shrink-0">
               {formatMoney(total, currency)}
             </span>
           </button>

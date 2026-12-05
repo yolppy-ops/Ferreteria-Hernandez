@@ -51,7 +51,7 @@ export function InvoiceReceiptModal({
             <button
               type="button"
               onClick={handlePrint}
-              className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors whitespace-nowrap"
+              className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap"
             >
               <Printer className="w-4 h-4" />
               Imprimir

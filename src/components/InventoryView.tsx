@@ -145,7 +145,7 @@ export function InventoryView({ onNewProduct, onEditProduct }: InventoryViewProp
           <button
             type="button"
             onClick={onNewProduct}
-            className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors whitespace-nowrap"
+            className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap"
           >
             <Plus className="w-4 h-4" />
             Nuevo producto
@@ -199,13 +199,13 @@ export function InventoryView({ onNewProduct, onEditProduct }: InventoryViewProp
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Buscar por nombre, código de barras o SKU..."
-              className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
           <button
             type="button"
             onClick={() => setScannerOpen(true)}
-            className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 hover:border-orange-400 hover:text-orange-600 transition-colors"
+            className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 hover:border-blue-400 hover:text-blue-600 transition-colors"
             title="Buscar escaneando código"
           >
             <Camera className="w-4 h-4" />
@@ -250,7 +250,7 @@ export function InventoryView({ onNewProduct, onEditProduct }: InventoryViewProp
             <button
               type="button"
               onClick={onNewProduct}
-              className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors"
+              className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors"
             >
               <Plus className="w-4 h-4" />
               Registrar primer producto
@@ -330,7 +330,7 @@ export function InventoryView({ onNewProduct, onEditProduct }: InventoryViewProp
                                 setAdjustTarget(p);
                                 setAdjustDelta('');
                               }}
-                              className="min-h-[36px] min-w-[36px] flex items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 hover:text-orange-600 transition-colors"
+                              className="min-h-[36px] min-w-[36px] flex items-center justify-center rounded-lg text-slate-600 hover:bg-sky-50 hover:text-blue-600 transition-colors"
                               title="Ajustar stock"
                             >
                               <ArrowUpDown className="w-4 h-4" />
@@ -461,7 +461,7 @@ export function InventoryView({ onNewProduct, onEditProduct }: InventoryViewProp
                   value={adjustDelta}
                   onChange={(e) => setAdjustDelta(e.target.value)}
                   placeholder="Ej. 10 o -2"
-                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
               <div className="flex justify-end gap-2">
@@ -475,7 +475,7 @@ export function InventoryView({ onNewProduct, onEditProduct }: InventoryViewProp
                 <button
                   type="submit"
                   disabled={adjustSaving}
-                  className="min-h-[44px] px-4 py-2 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 disabled:opacity-50"
+                  className="min-h-[44px] px-4 py-2 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 disabled:opacity-50"
                 >
                   {adjustSaving ? 'Guardando...' : 'Aplicar'}
                 </button>

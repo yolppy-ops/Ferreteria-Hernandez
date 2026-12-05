@@ -220,7 +220,7 @@ export function ReportsView() {
           <button
             type="button"
             onClick={() => window.print()}
-            className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors whitespace-nowrap"
+            className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap"
           >
             <Printer className="w-4 h-4" />
             Imprimir
@@ -232,7 +232,7 @@ export function ReportsView() {
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <div className="bg-white border border-slate-200 rounded-2xl p-4">
           <span className="text-xs font-medium text-slate-500 block">Ventas totales del mes</span>
-          <span className="text-2xl font-extrabold font-mono tabular-nums text-orange-600 mt-1 block">
+          <span className="text-2xl font-extrabold font-mono tabular-nums text-blue-600 mt-1 block">
             {formatMoney(summary.totalSales, currency)}
           </span>
         </div>
@@ -300,7 +300,7 @@ export function ReportsView() {
                       <div
                         style={{ height: d.total > 0 ? `${heightPct}%` : '3px' }}
                         className={`w-full max-w-[18px] rounded-t-md transition-colors ${
-                          d.total > 0 ? 'bg-orange-500 group-hover:bg-orange-600' : 'bg-slate-200'
+                          d.total > 0 ? 'bg-blue-500 group-hover:bg-blue-600' : 'bg-sky-100'
                         }`}
                       />
                     </div>
@@ -333,7 +333,7 @@ export function ReportsView() {
                 <div className="h-2 rounded-full bg-slate-100 overflow-hidden">
                   <div
                     style={{ width: `${pm.share}%` }}
-                    className="h-full bg-slate-900 rounded-full transition-all"
+                    className="h-full bg-blue-600 rounded-full transition-all"
                   />
                 </div>
               </div>

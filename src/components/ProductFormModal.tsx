@@ -142,7 +142,7 @@ export function ProductFormModal({
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Ej. Martillo de uña 16 oz mango fibra"
-                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
 
@@ -159,12 +159,12 @@ export function ProductFormModal({
                     value={barcode}
                     onChange={(e) => setBarcode(e.target.value)}
                     placeholder="Escanea o escribe..."
-                    className="flex-1 min-w-0 min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 text-sm font-mono text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                    className="flex-1 min-w-0 min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 text-sm font-mono text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                   />
                   <button
                     type="button"
                     onClick={() => setScannerOpen(true)}
-                    className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-slate-300 text-slate-700 hover:border-orange-500 hover:text-orange-600 transition-colors"
+                    className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-slate-300 text-slate-700 hover:border-blue-500 hover:text-blue-600 transition-colors"
                     title="Escanear con cámara"
                   >
                     <Camera className="w-4 h-4" />
@@ -172,7 +172,7 @@ export function ProductFormModal({
                   <button
                     type="button"
                     onClick={handleGenerateBarcode}
-                    className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-slate-300 text-slate-700 hover:border-orange-500 hover:text-orange-600 transition-colors"
+                    className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-slate-300 text-slate-700 hover:border-blue-500 hover:text-blue-600 transition-colors"
                     title="Generar código interno"
                   >
                     <Sparkles className="w-4 h-4" />
@@ -191,7 +191,7 @@ export function ProductFormModal({
                   value={sku}
                   onChange={(e) => setSku(e.target.value)}
                   placeholder="Ej. MAR-016"
-                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
             </div>
@@ -205,7 +205,7 @@ export function ProductFormModal({
                   id="prod-cat"
                   value={category}
                   onChange={(e) => setCategory(e.target.value)}
-                  className="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  className="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 >
                   {HARDWARE_CATEGORIES.map((c) => (
                     <option key={c} value={c}>
@@ -223,7 +223,7 @@ export function ProductFormModal({
                   id="prod-unit"
                   value={unit}
                   onChange={(e) => setUnit(e.target.value)}
-                  className="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  className="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 >
                   {PRODUCT_UNITS.map((u) => (
                     <option key={u} value={u}>
@@ -247,7 +247,7 @@ export function ProductFormModal({
                   value={costPrice}
                   onChange={(e) => setCostPrice(e.target.value)}
                   placeholder="0.00"
-                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
 
@@ -271,7 +271,7 @@ export function ProductFormModal({
                   value={salePrice}
                   onChange={(e) => setSalePrice(e.target.value)}
                   placeholder="0.00"
-                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
             </div>
@@ -288,7 +288,7 @@ export function ProductFormModal({
                   step="any"
                   value={stock}
                   onChange={(e) => setStock(e.target.value)}
-                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
 
@@ -303,7 +303,7 @@ export function ProductFormModal({
                   step="any"
                   value={minStock}
                   onChange={(e) => setMinStock(e.target.value)}
-                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
             </div>
@@ -319,7 +319,7 @@ export function ProductFormModal({
               <button
                 type="submit"
                 disabled={saving}
-                className="min-h-[44px] px-5 py-2 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 disabled:opacity-50 transition-colors"
+                className="min-h-[44px] px-5 py-2 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 disabled:opacity-50 transition-colors"
               >
                 {saving ? 'Guardando...' : editingProduct ? 'Guardar cambios' : 'Crear producto'}
               </button>

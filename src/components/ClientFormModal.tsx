@@ -108,7 +108,7 @@ export function ClientFormModal({
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Ej. Constructora del Valle / Juan Pérez"
-              className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
 
@@ -124,7 +124,7 @@ export function ClientFormModal({
                 value={documentId}
                 onChange={(e) => setDocumentId(e.target.value)}
                 placeholder="Documento fiscal"
-                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
 
@@ -139,7 +139,7 @@ export function ClientFormModal({
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="Número de contacto"
-                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
           </div>
@@ -155,7 +155,7 @@ export function ClientFormModal({
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="correo@ejemplo.com"
-              className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
 
@@ -170,7 +170,7 @@ export function ClientFormModal({
               value={address}
               onChange={(e) => setAddress(e.target.value)}
               placeholder="Calle, colonia, obra o referencia"
-              className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
 
@@ -185,7 +185,7 @@ export function ClientFormModal({
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Condiciones de crédito, obra, horario..."
-              className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
 
@@ -200,7 +200,7 @@ export function ClientFormModal({
             <button
               type="submit"
               disabled={saving}
-              className="min-h-[44px] px-5 py-2 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 disabled:opacity-50 transition-colors"
+              className="min-h-[44px] px-5 py-2 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 disabled:opacity-50 transition-colors"
             >
               {saving ? 'Guardando...' : editingClient ? 'Guardar cambios' : 'Crear cliente'}
             </button>

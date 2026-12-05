@@ -62,7 +62,7 @@ export function ClientsView({ onNewClient, onEditClient }: ClientsViewProps) {
         <button
           type="button"
           onClick={onNewClient}
-          className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors whitespace-nowrap"
+          className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap"
         >
           <Plus className="w-4 h-4" />
           Nuevo cliente
@@ -94,7 +94,7 @@ export function ClientsView({ onNewClient, onEditClient }: ClientsViewProps) {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Buscar cliente por nombre, NIT/RFC o teléfono..."
-          className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+          className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
       </div>
 
@@ -109,7 +109,7 @@ export function ClientsView({ onNewClient, onEditClient }: ClientsViewProps) {
           <button
             type="button"
             onClick={onNewClient}
-            className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors"
+            className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors"
           >
             <Plus className="w-4 h-4" />
             Registrar primer cliente
@@ -159,7 +159,7 @@ export function ClientsView({ onNewClient, onEditClient }: ClientsViewProps) {
                           <button
                             type="button"
                             onClick={() => setHistoryClient(client)}
-                            className="min-h-[36px] min-w-[36px] flex items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 hover:text-orange-600 transition-colors"
+                            className="min-h-[36px] min-w-[36px] flex items-center justify-center rounded-lg text-slate-600 hover:bg-sky-50 hover:text-blue-600 transition-colors"
                             title="Ver compras"
                           >
                             <Receipt className="w-4 h-4" />

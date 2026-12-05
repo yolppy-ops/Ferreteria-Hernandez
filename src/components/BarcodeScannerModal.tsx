@@ -166,14 +166,14 @@ export function BarcodeScannerModal({
             />
             {!error && (
               <div className="pointer-events-none absolute inset-0 flex items-center justify-center p-8">
-                <div className="w-full max-w-xs h-32 border-2 border-orange-500 rounded-xl relative">
-                  <div className="absolute inset-x-3 top-1/2 -translate-y-1/2 h-0.5 bg-orange-500/80" />
+                <div className="w-full max-w-xs h-32 border-2 border-sky-400 rounded-xl relative">
+                  <div className="absolute inset-x-3 top-1/2 -translate-y-1/2 h-0.5 bg-sky-400/80" />
                 </div>
               </div>
             )}
             {error && (
               <div className="absolute inset-0 bg-slate-900/95 p-6 flex flex-col items-center justify-center text-center gap-3">
-                <Camera className="w-8 h-8 text-orange-400" />
+                <Camera className="w-8 h-8 text-sky-400" />
                 <p className="text-sm text-slate-200 leading-relaxed">{error}</p>
               </div>
             )}
@@ -185,11 +185,11 @@ export function BarcodeScannerModal({
               value={manualCode}
               onChange={(e) => setManualCode(e.target.value)}
               placeholder="O escribe el código manualmente..."
-              className="flex-1 min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
+              className="flex-1 min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
             />
             <button
               type="submit"
-              className="min-h-[44px] px-4 py-2 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors whitespace-nowrap shrink-0"
+              className="min-h-[44px] px-4 py-2 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap shrink-0"
             >
               Usar código
             </button>

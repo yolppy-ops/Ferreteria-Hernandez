@@ -86,7 +86,7 @@ export function InvoicesView({ onNavigateTab }: InvoicesViewProps) {
         <button
           type="button"
           onClick={() => onNavigateTab('pos')}
-          className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors whitespace-nowrap"
+          className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap"
         >
           <Plus className="w-4 h-4" />
           Nueva venta en Caja
@@ -122,7 +122,7 @@ export function InvoicesView({ onNavigateTab }: InvoicesViewProps) {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Buscar por número de factura o cliente..."
-            className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-500"
+            className="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
           />
         </div>
 
@@ -160,7 +160,7 @@ export function InvoicesView({ onNavigateTab }: InvoicesViewProps) {
           <button
             type="button"
             onClick={() => onNavigateTab('pos')}
-            className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors"
+            className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors"
           >
             <Plus className="w-4 h-4" />
             Ir a Caja POS
