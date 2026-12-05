@@ -1,0 +1,6 @@
+{
+  "name": "Ferretería Hernández POS",
+  "description": "Sistema punto de venta con control de inventario, clientes, facturación, lector de códigos de barras y reportes mensuales de ventas para Ferretería Hernández.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
